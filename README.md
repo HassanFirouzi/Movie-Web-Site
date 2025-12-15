@@ -1,8 +1,8 @@
-🎬 Movie Web Site
+## 🎬 Movie Web Site
 
 This project is a fully responsive movie website developed using HTML5, CSS3, and JavaScript. It is designed with a modern user interface and a strong focus on user experience.
 
-🚀 Features
+## 🚀 Features
 
 🌗 Dark & Light Mode support
 
@@ -16,14 +16,14 @@ This project is a fully responsive movie website developed using HTML5, CSS3, an
 
 📱 Responsive design for mobile, tablet, and desktop devices
 
-🛠️ Technologies Used
+## 🛠️ Technologies Used
 
-HTML5
+- HTML5
 
-CSS3 (Flexbox & Responsive Design)
+- CSS3 (Flexbox & Responsive Design)
 
-JavaScript (DOM Manipulation)
+- JavaScript (DOM Manipulation)
 
-🎥 Screen Gif
+### 🎥 Screen Gif
 
 ![](movie.gif)
